@@ -1,0 +1,324 @@
+{
+  "network": {
+    "timestamp": {
+      "selected": "bidirectional_first_seen_ms",
+      "alternatives": [
+        "bidirectional_first_seen_ms"
+      ],
+      "override": true
+    },
+    "start_time": {
+      "selected": "bidirectional_first_seen_ms",
+      "alternatives": [
+        "bidirectional_first_seen_ms"
+      ]
+    },
+    "end_time": {
+      "selected": "bidirectional_last_seen_ms",
+      "alternatives": [
+        "bidirectional_last_seen_ms"
+      ]
+    },
+    "label": {
+      "selected": null,
+      "alternatives": [
+        "application_category_name"
+      ],
+      "note": "No explicit attack label column found; preparation will infer binary_label from scenario filename."
+    },
+    "src_ip": {
+      "selected": "src_ip",
+      "alternatives": [
+        "src_ip"
+      ]
+    },
+    "dst_ip": {
+      "selected": "dst_ip",
+      "alternatives": [
+        "dst_ip"
+      ]
+    },
+    "src_port": {
+      "selected": "src_port",
+      "alternatives": [
+        "src_port"
+      ],
+      "override": true
+    },
+    "dst_port": {
+      "selected": "dst_port",
+      "alternatives": [
+        "dst_port"
+      ],
+      "override": true
+    },
+    "protocol": {
+      "selected": "protocol",
+      "alternatives": [
+        "protocol"
+      ],
+      "override": true
+    },
+    "service": {
+      "selected": "application_name",
+      "alternatives": [
+        "application_category_name",
+        "application_confidence",
+        "application_is_guessed",
+        "application_name"
+      ],
+      "override": true
+    },
+    "packet": {
+      "selected": "bidirectional_packets",
+      "alternatives": [
+        "bidirectional_ack_packets",
+        "bidirectional_cwr_packets",
+        "bidirectional_ece_packets",
+        "bidirectional_fin_packets",
+        "bidirectional_packets"
+      ]
+    },
+    "byte": {
+      "selected": "bidirectional_bytes",
+      "alternatives": [
+        "bidirectional_bytes",
+        "dst2src_bytes",
+        "src2dst_bytes"
+      ]
+    },
+    "flow": {
+      "selected": null,
+      "alternatives": []
+    },
+    "connection": {
+      "selected": null,
+      "alternatives": []
+    },
+    "request": {
+      "selected": "requested_server_name",
+      "alternatives": [
+        "requested_server_name"
+      ]
+    },
+    "station": {
+      "selected": null,
+      "alternatives": []
+    },
+    "session": {
+      "selected": null,
+      "alternatives": []
+    },
+    "host": {
+      "selected": null,
+      "alternatives": []
+    },
+    "power": {
+      "selected": null,
+      "alternatives": []
+    }
+  },
+  "host": {
+    "timestamp": {
+      "selected": "time",
+      "alternatives": [
+        "time",
+        "alarmtimer_alarmtimer_cancel",
+        "alarmtimer_alarmtimer_fired",
+        "alarmtimer_alarmtimer_start",
+        "alarmtimer_alarmtimer_suspend"
+      ]
+    },
+    "start_time": {
+      "selected": "alarmtimer_alarmtimer_start",
+      "alternatives": [
+        "alarmtimer_alarmtimer_start",
+        "jbd2_jbd2_handle_restart",
+        "jbd2_jbd2_handle_start",
+        "jbd2_jbd2_start_commit",
+        "mmc_mmc_request_start"
+      ]
+    },
+    "end_time": {
+      "selected": "alarmtimer_alarmtimer_suspend",
+      "alternatives": [
+        "alarmtimer_alarmtimer_suspend",
+        "jbd2_jbd2_end_commit",
+        "jbd2_jbd2_handle_extend",
+        "rpm_rpm_suspend",
+        "sched_sched_kthread_work_execute_end"
+      ]
+    },
+    "label": {
+      "selected": "Attack",
+      "alternatives": [
+        "Attack",
+        "Label"
+      ]
+    },
+    "src_ip": {
+      "selected": null,
+      "alternatives": []
+    },
+    "dst_ip": {
+      "selected": null,
+      "alternatives": []
+    },
+    "src_port": {
+      "selected": null,
+      "alternatives": []
+    },
+    "dst_port": {
+      "selected": null,
+      "alternatives": []
+    },
+    "protocol": {
+      "selected": null,
+      "alternatives": []
+    },
+    "service": {
+      "selected": null,
+      "alternatives": []
+    },
+    "packet": {
+      "selected": null,
+      "alternatives": []
+    },
+    "byte": {
+      "selected": null,
+      "alternatives": []
+    },
+    "flow": {
+      "selected": null,
+      "alternatives": []
+    },
+    "connection": {
+      "selected": "syscalls_sys_enter_connect",
+      "alternatives": [
+        "syscalls_sys_enter_connect",
+        "syscalls_sys_exit_connect"
+      ]
+    },
+    "request": {
+      "selected": "mmc_mmc_request_done",
+      "alternatives": [
+        "mmc_mmc_request_done",
+        "mmc_mmc_request_start",
+        "syscalls_sys_enter_request_key",
+        "syscalls_sys_exit_request_key",
+        "block_block_rq_requeue"
+      ]
+    },
+    "station": {
+      "selected": null,
+      "alternatives": []
+    },
+    "session": {
+      "selected": null,
+      "alternatives": []
+    },
+    "host": {
+      "selected": "kmem_kmem_cache_alloc",
+      "alternatives": [
+        "kmem_kmem_cache_alloc",
+        "kmem_kmem_cache_alloc_node",
+        "kmem_kmem_cache_free",
+        "kmem_mm_page_pcpu_drain",
+        "memory_error"
+      ]
+    },
+    "power": {
+      "selected": null,
+      "alternatives": []
+    }
+  },
+  "power": {
+    "timestamp": {
+      "selected": "time",
+      "alternatives": [
+        "time"
+      ]
+    },
+    "start_time": {
+      "selected": null,
+      "alternatives": []
+    },
+    "end_time": {
+      "selected": null,
+      "alternatives": []
+    },
+    "label": {
+      "selected": "Attack",
+      "alternatives": [
+        "Attack",
+        "Label",
+        "Attack-Group"
+      ]
+    },
+    "src_ip": {
+      "selected": null,
+      "alternatives": []
+    },
+    "dst_ip": {
+      "selected": null,
+      "alternatives": []
+    },
+    "src_port": {
+      "selected": null,
+      "alternatives": []
+    },
+    "dst_port": {
+      "selected": null,
+      "alternatives": []
+    },
+    "protocol": {
+      "selected": null,
+      "alternatives": []
+    },
+    "service": {
+      "selected": null,
+      "alternatives": []
+    },
+    "packet": {
+      "selected": null,
+      "alternatives": []
+    },
+    "byte": {
+      "selected": null,
+      "alternatives": []
+    },
+    "flow": {
+      "selected": null,
+      "alternatives": []
+    },
+    "connection": {
+      "selected": null,
+      "alternatives": []
+    },
+    "request": {
+      "selected": null,
+      "alternatives": []
+    },
+    "station": {
+      "selected": null,
+      "alternatives": []
+    },
+    "session": {
+      "selected": null,
+      "alternatives": []
+    },
+    "host": {
+      "selected": null,
+      "alternatives": []
+    },
+    "power": {
+      "selected": "bus_voltage_V",
+      "alternatives": [
+        "bus_voltage_V",
+        "current_mA",
+        "power_mW",
+        "shunt_voltage"
+      ]
+    }
+  }
+}

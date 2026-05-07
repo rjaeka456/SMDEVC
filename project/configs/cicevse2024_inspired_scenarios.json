@@ -1,0 +1,196 @@
+{
+  "name": "cicevse2024_inspired_smdevc_scenarios",
+  "source": {
+    "title": "Enhancing EV Charging Station Security Using A Multi-dimensional Dataset: CICEVSE2024",
+    "doi": "10.21203/rs.3.rs-4046330/v1",
+    "url": "https://assets-eu.researchsquare.com/files/rs-4046330/v1_covered_373111ae-352a-4ce6-8092-55218a3588d2.pdf"
+  },
+  "safety": {
+    "scope": "private lab subnet only",
+    "default_lab_subnet": "172.28.240.0/24",
+    "default_target_ip": "172.28.240.10",
+    "default_target_port": 9000,
+    "default_scan_ports": "22,53,80,443,8080,8443,9000,15118",
+    "max_scan_ports": 32,
+    "default_slowloris_connections": 20,
+    "max_slowloris_connections": 64
+  },
+  "normal_patterns": [
+    {
+      "name": "normal-idle",
+      "state": "idle",
+      "label": "Benign",
+      "description": "No EVCC session; OCPP heartbeat traffic only."
+    },
+    {
+      "name": "heartbeat",
+      "state": "idle",
+      "label": "Benign",
+      "description": "Regular OCPP heartbeat activity."
+    },
+    {
+      "name": "normal-charging",
+      "state": "charging",
+      "label": "Benign",
+      "description": "EVCC connected; ISO 15118 and OCPP charging activity."
+    },
+    {
+      "name": "normal-meter-values",
+      "state": "charging",
+      "label": "Benign",
+      "description": "Normal OCPP charging data transmission."
+    },
+    {
+      "name": "benign-delay",
+      "state": "idle_or_charging",
+      "label": "Benign",
+      "description": "Benign timing delay that does not violate protocol semantics."
+    },
+    {
+      "name": "benign-jitter",
+      "state": "idle_or_charging",
+      "label": "Benign",
+      "description": "Benign timing jitter that does not violate protocol semantics."
+    }
+  ],
+  "network_attacks": [
+    {
+      "name": "tcp-port-scan",
+      "category": "Recon",
+      "tool_family": "nmap",
+      "target_interface": "OCPP or ISO15118 lab interface",
+      "primary_rules": [1, 2],
+      "description": "Bounded TCP port scan across the configured lab port list."
+    },
+    {
+      "name": "service-version-detection",
+      "category": "Recon",
+      "tool_family": "nmap",
+      "target_interface": "OCPP or ISO15118 lab interface",
+      "primary_rules": [1, 2],
+      "description": "Bounded service and version detection across the configured lab port list."
+    },
+    {
+      "name": "os-fingerprinting",
+      "category": "Recon",
+      "tool_family": "nmap",
+      "target_interface": "OCPP or ISO15118 lab interface",
+      "primary_rules": [1, 2, 6],
+      "description": "Bounded OS fingerprinting probe."
+    },
+    {
+      "name": "aggressive-scan",
+      "category": "Recon",
+      "tool_family": "nmap",
+      "target_interface": "OCPP or ISO15118 lab interface",
+      "primary_rules": [1, 2, 6],
+      "description": "Bounded aggressive scan over the configured lab port list."
+    },
+    {
+      "name": "syn-stealth-scan",
+      "category": "Recon",
+      "tool_family": "nmap",
+      "target_interface": "OCPP or ISO15118 lab interface",
+      "primary_rules": [1, 2, 6],
+      "description": "Bounded SYN scan over the configured lab port list."
+    },
+    {
+      "name": "vulnerability-scan",
+      "category": "Recon",
+      "tool_family": "nmap",
+      "target_interface": "OCPP or ISO15118 lab interface",
+      "primary_rules": [1, 6],
+      "description": "Bounded vulnerability script scan against the configured service port."
+    },
+    {
+      "name": "slowloris-scan",
+      "category": "Recon",
+      "tool_family": "hping3",
+      "target_interface": "OCPP service port",
+      "primary_rules": [6],
+      "description": "Bounded TCP SYN connection-pressure probe against the configured service port."
+    },
+    {
+      "name": "udp-flood",
+      "category": "DoS",
+      "tool_family": "hping3",
+      "target_interface": "OCPP or ISO15118 lab interface",
+      "primary_rules": [6],
+      "description": "Bounded UDP packet-rate stress."
+    },
+    {
+      "name": "icmp-flood",
+      "category": "DoS",
+      "tool_family": "hping3",
+      "target_interface": "OCPP or ISO15118 lab interface",
+      "primary_rules": [6],
+      "description": "Bounded ICMP packet-rate stress."
+    },
+    {
+      "name": "pshack-flood",
+      "category": "DoS",
+      "tool_family": "hping3",
+      "target_interface": "OCPP or ISO15118 lab interface",
+      "primary_rules": [6],
+      "description": "Bounded TCP PSH/ACK packet-rate stress."
+    },
+    {
+      "name": "icmp-fragmentation",
+      "category": "DoS",
+      "tool_family": "hping3",
+      "target_interface": "OCPP or ISO15118 lab interface",
+      "primary_rules": [6],
+      "description": "Bounded fragmented ICMP traffic."
+    },
+    {
+      "name": "tcp-flood",
+      "category": "DoS",
+      "tool_family": "hping3",
+      "target_interface": "OCPP or ISO15118 lab interface",
+      "primary_rules": [6],
+      "description": "Bounded TCP packet-rate stress."
+    },
+    {
+      "name": "syn-flood",
+      "category": "DoS",
+      "tool_family": "hping3",
+      "target_interface": "OCPP or ISO15118 lab interface",
+      "primary_rules": [6],
+      "description": "Bounded TCP SYN packet-rate stress."
+    },
+    {
+      "name": "synonymousIP-flood",
+      "category": "DoS",
+      "tool_family": "hping3",
+      "target_interface": "OCPP or ISO15118 lab interface",
+      "primary_rules": [6],
+      "description": "Bounded spoof-source SYN packet-rate stress inside the lab."
+    }
+  ],
+  "host_power_hooks": [
+    {
+      "name": "payload-download",
+      "category": "Backdoor",
+      "primary_rules": [3],
+      "requires_fields": ["download_flag", "authorized"]
+    },
+    {
+      "name": "file-permission-manipulation",
+      "category": "Backdoor",
+      "primary_rules": [4],
+      "requires_fields": ["file_operation_flag", "permission_change_flag", "authorized"]
+    },
+    {
+      "name": "charging-unrelated-crypto",
+      "category": "Backdoor",
+      "primary_rules": [4],
+      "requires_fields": ["crypto_operation_flag", "charging_unrelated_crypto"]
+    },
+    {
+      "name": "cryptojacking-compute",
+      "category": "Cryptojacking",
+      "primary_rules": [5, 7],
+      "requires_fields": ["suspicious_compute_flag", "cpu_usage", "power_deviation_score"]
+    }
+  ]
+}

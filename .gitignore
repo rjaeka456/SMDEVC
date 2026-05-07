@@ -1,0 +1,65 @@
+# Secrets and local environment
+.agents/
+.codex
+.git/
+.env
+.env.*
+!.env.example
+project/.env
+project/.env.*
+!project/.env.example
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+project/.venv-smdevc/
+
+# Notebook and OS/editor noise
+.ipynb_checkpoints/
+.DS_Store
+*Zone.Identifier
+
+# Manuscripts, local reference papers, docs, and figures are not part of this release.
+2503.14799v1.pdf
+sensors-23-09504-v2.pdf
+paper*.pdf
+manuscript*.pdf
+submission*.pdf
+draft*.pdf
+figure7_tradeoff.*
+project/docs/
+project/results/
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.drawio
+*.mmd
+
+# External/reference code and external raw corpora are not part of this release.
+code/
+dataset_origin/
+
+# Local runtime state
+project/logs/
+project/shared/*
+!project/shared/.gitkeep
+logs/
+
+# Backups and archives
+backups/
+*.tar
+*.tar.gz
+*.tgz
+
+# Native build outputs
+project/smdevc_project/native/*.so
+project/smdevc_project/native/smdevc_cli

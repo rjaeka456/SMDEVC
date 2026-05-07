@@ -1,0 +1,503 @@
+{
+  "mode": "generated_train_cicevse_network_test",
+  "generated_prepared_dir": "dataset_prepared_flow_stats_cnnfix_seq10",
+  "origin": "/home/hoon/smdevc/dataset_origin",
+  "network_test_files": 59,
+  "window_size_sec": 1.0,
+  "sequence_length": 10,
+  "rows": {
+    "train": 896,
+    "val": 896,
+    "test": 6294
+  },
+  "cnn_rows": {
+    "train": 1311,
+    "val": 1311,
+    "test": 6294
+  },
+  "test_label_counts": {
+    "1": 6218,
+    "0": 76
+  },
+  "test_label_fine_counts": {
+    "aggressive-scan": 516,
+    "benign": 76,
+    "icmp-flood": 22,
+    "icmp-fragmentation": 23,
+    "os-fingerprinting": 596,
+    "port-scan": 567,
+    "portscan": 548,
+    "push-ack-flood": 29,
+    "service-detection": 613,
+    "service-detection-scan": 221,
+    "slowloris-scan": 143,
+    "syn-flood": 52,
+    "syn-stealth": 490,
+    "syn-stealth-scan": 473,
+    "synonymous-ip": 24,
+    "synonymous-ip-flood": 17,
+    "tcp-flood": 47,
+    "udp-flood": 1186,
+    "vulnerability-scan": 651
+  },
+  "cicevse_test_preparation": [
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-Charging-Benign.csv",
+      "source_rows": 14,
+      "window_rows": 11,
+      "binary_label": 0,
+      "label_fine": "benign"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-charging-Aggressive-scan.csv",
+      "source_rows": 9999,
+      "window_rows": 140,
+      "binary_label": 1,
+      "label_fine": "aggressive-scan"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-charging-icmp-flood.csv",
+      "source_rows": 2,
+      "window_rows": 2,
+      "binary_label": 1,
+      "label_fine": "icmp-flood"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-charging-icmp-fragmentation.csv",
+      "source_rows": 11,
+      "window_rows": 10,
+      "binary_label": 1,
+      "label_fine": "icmp-fragmentation"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-charging-os-fingerprinting.csv",
+      "source_rows": 4764,
+      "window_rows": 261,
+      "binary_label": 1,
+      "label_fine": "os-fingerprinting"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-charging-portscan.csv",
+      "source_rows": 8117,
+      "window_rows": 244,
+      "binary_label": 1,
+      "label_fine": "portscan"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-charging-push-ack-flood.csv",
+      "source_rows": 65536,
+      "window_rows": 3,
+      "binary_label": 1,
+      "label_fine": "push-ack-flood"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-charging-service-detection.csv",
+      "source_rows": 3629,
+      "window_rows": 284,
+      "binary_label": 1,
+      "label_fine": "service-detection"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-charging-slowLoris-scan.csv",
+      "source_rows": 1966,
+      "window_rows": 48,
+      "binary_label": 1,
+      "label_fine": "slowloris-scan"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-charging-syn-flood.csv",
+      "source_rows": 65558,
+      "window_rows": 21,
+      "binary_label": 1,
+      "label_fine": "syn-flood"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-charging-syn-stealth.csv",
+      "source_rows": 8032,
+      "window_rows": 256,
+      "binary_label": 1,
+      "label_fine": "syn-stealth"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-charging-synonymous-ip.csv",
+      "source_rows": 65548,
+      "window_rows": 13,
+      "binary_label": 1,
+      "label_fine": "synonymous-ip"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-charging-tcp-flood.csv",
+      "source_rows": 65547,
+      "window_rows": 14,
+      "binary_label": 1,
+      "label_fine": "tcp-flood"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-charging-udp-flood.csv",
+      "source_rows": 7885,
+      "window_rows": 293,
+      "binary_label": 1,
+      "label_fine": "udp-flood"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-charging-vulnerability-scan.csv",
+      "source_rows": 9115,
+      "window_rows": 249,
+      "binary_label": 1,
+      "label_fine": "vulnerability-scan"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-idle-aggressive-scan.csv",
+      "source_rows": 2333,
+      "window_rows": 20,
+      "binary_label": 1,
+      "label_fine": "aggressive-scan"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-idle-benign.csv",
+      "source_rows": 68,
+      "window_rows": 65,
+      "binary_label": 0,
+      "label_fine": "benign"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-idle-icmp-fragmentation.csv",
+      "source_rows": 5,
+      "window_rows": 5,
+      "binary_label": 1,
+      "label_fine": "icmp-fragmentation"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-idle-os-fingerprinting.csv",
+      "source_rows": 3617,
+      "window_rows": 39,
+      "binary_label": 1,
+      "label_fine": "os-fingerprinting"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-idle-portscan.csv",
+      "source_rows": 4975,
+      "window_rows": 304,
+      "binary_label": 1,
+      "label_fine": "portscan"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-idle-service-detection.csv",
+      "source_rows": 3512,
+      "window_rows": 30,
+      "binary_label": 1,
+      "label_fine": "service-detection"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-idle-slowloris-scan.csv",
+      "source_rows": 2235,
+      "window_rows": 95,
+      "binary_label": 1,
+      "label_fine": "slowloris-scan"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-idle-syn-flood.csv",
+      "source_rows": 65549,
+      "window_rows": 16,
+      "binary_label": 1,
+      "label_fine": "syn-flood"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-idle-syn-stealth-scan.csv",
+      "source_rows": 7215,
+      "window_rows": 35,
+      "binary_label": 1,
+      "label_fine": "syn-stealth-scan"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-idle-synonymous-ip.csv",
+      "source_rows": 65545,
+      "window_rows": 11,
+      "binary_label": 1,
+      "label_fine": "synonymous-ip"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-idle-tcp-flood.csv",
+      "source_rows": 65540,
+      "window_rows": 7,
+      "binary_label": 1,
+      "label_fine": "tcp-flood"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-idle-udp-flood.csv",
+      "source_rows": 8071,
+      "window_rows": 296,
+      "binary_label": 1,
+      "label_fine": "udp-flood"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-A/csv/EVSE-A-idle-vulnerability-scan.csv",
+      "source_rows": 3466,
+      "window_rows": 17,
+      "binary_label": 1,
+      "label_fine": "vulnerability-scan"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-MaliciousEV-aggressive-scan.csv",
+      "source_rows": 16361,
+      "window_rows": 58,
+      "binary_label": 1,
+      "label_fine": "aggressive-scan"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-MaliciousEV-os-fingerprinting.csv",
+      "source_rows": 18259,
+      "window_rows": 36,
+      "binary_label": 1,
+      "label_fine": "os-fingerprinting"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-MaliciousEV-port-scan.csv",
+      "source_rows": 158013,
+      "window_rows": 174,
+      "binary_label": 1,
+      "label_fine": "port-scan"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-MaliciousEV-service-detection.csv",
+      "source_rows": 87089,
+      "window_rows": 115,
+      "binary_label": 1,
+      "label_fine": "service-detection"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-MaliciousEV-syn-stealth-scan.csv",
+      "source_rows": 228001,
+      "window_rows": 230,
+      "binary_label": 1,
+      "label_fine": "syn-stealth-scan"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-MaliciousEV-vulnerability-scan.csv",
+      "source_rows": 57058,
+      "window_rows": 74,
+      "binary_label": 1,
+      "label_fine": "vulnerability-scan"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-charging-aggressive-scan.csv",
+      "source_rows": 37872,
+      "window_rows": 117,
+      "binary_label": 1,
+      "label_fine": "aggressive-scan"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-charging-icmp-flood.csv",
+      "source_rows": 30,
+      "window_rows": 10,
+      "binary_label": 1,
+      "label_fine": "icmp-flood"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-charging-os-fingerprinting.csv",
+      "source_rows": 67971,
+      "window_rows": 144,
+      "binary_label": 1,
+      "label_fine": "os-fingerprinting"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-charging-port-scan.csv",
+      "source_rows": 177409,
+      "window_rows": 252,
+      "binary_label": 1,
+      "label_fine": "port-scan"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-charging-push-ack-flood.csv",
+      "source_rows": 65559,
+      "window_rows": 13,
+      "binary_label": 1,
+      "label_fine": "push-ack-flood"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-charging-service-detection-scan.csv",
+      "source_rows": 165171,
+      "window_rows": 221,
+      "binary_label": 1,
+      "label_fine": "service-detection-scan"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-charging-syn-flood.csv",
+      "source_rows": 65548,
+      "window_rows": 10,
+      "binary_label": 1,
+      "label_fine": "syn-flood"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-charging-syn-stealth.csv",
+      "source_rows": 214065,
+      "window_rows": 234,
+      "binary_label": 1,
+      "label_fine": "syn-stealth"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-charging-synonymous-ip-flood.csv",
+      "source_rows": 65546,
+      "window_rows": 8,
+      "binary_label": 1,
+      "label_fine": "synonymous-ip-flood"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-charging-tcp-flood.csv",
+      "source_rows": 65543,
+      "window_rows": 8,
+      "binary_label": 1,
+      "label_fine": "tcp-flood"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-charging-udp-flood.csv",
+      "source_rows": 8490,
+      "window_rows": 301,
+      "binary_label": 1,
+      "label_fine": "udp-flood"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-charging-vulnerability-scan.csv",
+      "source_rows": 110121,
+      "window_rows": 160,
+      "binary_label": 1,
+      "label_fine": "vulnerability-scan"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-idle-aggressive-scan.csv",
+      "source_rows": 35957,
+      "window_rows": 181,
+      "binary_label": 1,
+      "label_fine": "aggressive-scan"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-idle-icmp-flood.csv",
+      "source_rows": 30,
+      "window_rows": 10,
+      "binary_label": 1,
+      "label_fine": "icmp-flood"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-idle-icmp-fragmentation.csv",
+      "source_rows": 12,
+      "window_rows": 8,
+      "binary_label": 1,
+      "label_fine": "icmp-fragmentation"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-idle-os-fingerprinting.csv",
+      "source_rows": 45662,
+      "window_rows": 116,
+      "binary_label": 1,
+      "label_fine": "os-fingerprinting"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-idle-port-scan.csv",
+      "source_rows": 78145,
+      "window_rows": 141,
+      "binary_label": 1,
+      "label_fine": "port-scan"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-idle-push-ack-flood.csv",
+      "source_rows": 65559,
+      "window_rows": 13,
+      "binary_label": 1,
+      "label_fine": "push-ack-flood"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-idle-service-detection.csv",
+      "source_rows": 33455,
+      "window_rows": 184,
+      "binary_label": 1,
+      "label_fine": "service-detection"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-idle-syn-flood.csv",
+      "source_rows": 65541,
+      "window_rows": 5,
+      "binary_label": 1,
+      "label_fine": "syn-flood"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-idle-syn-stealth-scan.csv",
+      "source_rows": 73633,
+      "window_rows": 208,
+      "binary_label": 1,
+      "label_fine": "syn-stealth-scan"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-idle-synonymous-ip-flood.csv",
+      "source_rows": 65546,
+      "window_rows": 9,
+      "binary_label": 1,
+      "label_fine": "synonymous-ip-flood"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-idle-tcp-flood.csv",
+      "source_rows": 65564,
+      "window_rows": 18,
+      "binary_label": 1,
+      "label_fine": "tcp-flood"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-idle-udp-flood.csv",
+      "source_rows": 8029,
+      "window_rows": 296,
+      "binary_label": 1,
+      "label_fine": "udp-flood"
+    },
+    {
+      "source_file": "/home/hoon/smdevc/dataset_origin/Network Traffic/EVSE-B/csv/EVSE-B-idle-vulnerability-scan.csv",
+      "source_rows": 51607,
+      "window_rows": 151,
+      "binary_label": 1,
+      "label_fine": "vulnerability-scan"
+    }
+  ],
+  "warnings": [
+    "Primary network path not found: /home/hoon/smdevc/dataset_origin/Network Traffic/csv; scanning Network Traffic/**/csv instead",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-CHARGING-AGRESSIVE-SCAN.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-CHARGING-ICMP-FLOOD.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-CHARGING-ICMP-FRAGMENTATION_old.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-CHARGING-OSFINGERPRINTING.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-CHARGING-PORTSCAN.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-CHARGING-PUSH-ACK-FLOOD.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-CHARGING-SERVICE-DETECTION.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-CHARGING-SYN-FLOOD.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-CHARGING-SYN-STEALTH.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-CHARGING-SYNONYMOUS-IP-FLOOD.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-CHARGING-TCP-FLOOD.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-CHARGING-UDP-FLOOD.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-CHARGING-VULNERABILITY-SCAN.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-ICMP-FRAGEMENTATION-UPDATED.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-AGGRESSIVE-SCAN.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-CRYPTOJACKING.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-ICMP-FLOOD.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-ICMP-FRAGMENTATION.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-OSFINGERPINTING.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-PORTSCAN.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-PUSH-ACK-FLOOD.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-SERVICE-DETECTION.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-SLOWLORIS.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-SYN-FLOOD.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-SYN-STEALTH.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-SYNONYMOUS-IP-FLOOD.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-TCP-FLOOD.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-UDP-FLOOD.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-VULNERABILITY-SCAN.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-MaliciousEV-AGRESSIVE-SCAN.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-MaliciousEV-OS-SCAN.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-MaliciousEV-PORTSCAN.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-MaliciousEV-SERVICE-DETECTION.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-MaliciousEV-SYN-STEALTH.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-MaliciousEV-VULNERABILITY-SCAN.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-charging-backdoor_2.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-charging-benign.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-charging-cryptojacking.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-idle-backdoor_2.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-idle-benign_updated.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 2\n",
+    "Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-idle-cryptojacking2.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3\n",
+    "Primary network path not found: /home/hoon/smdevc/dataset_origin/Network Traffic/csv; scanning Network Traffic/**/csv instead"
+  ]
+}

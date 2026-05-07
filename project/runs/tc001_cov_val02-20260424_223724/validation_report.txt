@@ -1,0 +1,2 @@
+PASS tc001_cov_val02: {"pcap_file": "pcaps/tc001_cov_val02_evse.pcap", "measurement_duration_sec": 300.0001149177551, "capture_duration_sec": 306.0484778881073, "capture_start_margin_sec": 0.026005983352661133, "capture_end_margin_sec": 6.022356986999512, "attack_windows": 5, "transition_windows": 10, "recon_count": 3, "dos_count": 2, "dry_run_count": 0}
+PASS overall: all requested scenarios validated successfully

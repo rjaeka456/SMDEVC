@@ -1,0 +1,15 @@
+{
+  "scenario_id": "tc001_cov_val03",
+  "scenario_type": "attack_charging",
+  "run_dir": "runs/tc001_cov_val03-20260424_224757",
+  "archived_at_epoch": 1777038793.3974414,
+  "archived_at_iso": "2026-04-24T13:53:13.397Z",
+  "pcap_file": "pcaps/tc001_cov_val03_evse.pcap",
+  "pcap": {
+    "pcap_file": "pcaps/tc001_cov_val03_evse.pcap",
+    "archived_pcap_file": "runs/tc001_cov_val03-20260424_224757/pcaps/tc001_cov_val03_evse.pcap",
+    "size_bytes": 1034998,
+    "sha256": "eb9a0eb4e030d661a8496cb71c74ecb04058f7930f79850c02215f40313cfa6e"
+  },
+  "timing_log": "logs/tc001_cov_val03_timing.log"
+}

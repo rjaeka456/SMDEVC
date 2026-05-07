@@ -1,0 +1,83 @@
+Primary network path not found: /home/hoon/smdevc/dataset_origin/Network Traffic/csv; scanning Network Traffic/**/csv instead
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-CHARGING-AGRESSIVE-SCAN.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-CHARGING-ICMP-FLOOD.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-CHARGING-ICMP-FRAGMENTATION_old.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-CHARGING-OSFINGERPRINTING.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-CHARGING-PORTSCAN.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-CHARGING-PUSH-ACK-FLOOD.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-CHARGING-SERVICE-DETECTION.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-CHARGING-SYN-FLOOD.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-CHARGING-SYN-STEALTH.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-CHARGING-SYNONYMOUS-IP-FLOOD.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-CHARGING-TCP-FLOOD.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-CHARGING-UDP-FLOOD.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-CHARGING-VULNERABILITY-SCAN.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-ICMP-FRAGEMENTATION-UPDATED.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-AGGRESSIVE-SCAN.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-CRYPTOJACKING.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-ICMP-FLOOD.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-ICMP-FRAGMENTATION.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-OSFINGERPINTING.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-PORTSCAN.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-PUSH-ACK-FLOOD.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-SERVICE-DETECTION.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-SLOWLORIS.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-SYN-FLOOD.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-SYN-STEALTH.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-SYNONYMOUS-IP-FLOOD.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-TCP-FLOOD.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-UDP-FLOOD.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-IDLE-VULNERABILITY-SCAN.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-MaliciousEV-AGRESSIVE-SCAN.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-MaliciousEV-OS-SCAN.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-MaliciousEV-PORTSCAN.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-MaliciousEV-SERVICE-DETECTION.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-MaliciousEV-SYN-STEALTH.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-MaliciousEV-VULNERABILITY-SCAN.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-charging-backdoor_2.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-charging-benign.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-charging-cryptojacking.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-idle-backdoor_2.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-idle-benign_updated.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 2
+
+Skipping malformed/empty file /home/hoon/smdevc/dataset_origin/Host Events/Individual Files/EVSE-B-idle-cryptojacking2.csv: Error tokenizing data. C error: Expected 1 fields in line 4, saw 3
+

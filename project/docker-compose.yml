@@ -1,0 +1,157 @@
+services:
+  csms:
+    build:
+      context: .
+      dockerfile: docker/csms/Dockerfile
+    init: true
+    environment:
+      LOG_DIR: /logs
+      HEARTBEAT_INTERVAL_SEC: ${HEARTBEAT_INTERVAL_SEC:-30}
+      SCENARIO_ID: ${SCENARIO_ID:-baseline}
+      SCENARIO_TYPE: ${SCENARIO_TYPE:-baseline}
+    expose:
+      - "9000"
+    volumes:
+      - ./logs/csms:/logs
+      - ./shared:/shared
+    healthcheck:
+      test: ["CMD-SHELL", "nc -z 127.0.0.1 9000"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+      start_period: 5s
+    networks:
+      ocpp_net:
+        ipv4_address: ${OCPP_CSMS_IP:-172.28.240.20}
+
+  evse:
+    build:
+      context: .
+      dockerfile: docker/evse/Dockerfile
+    init: true
+    depends_on:
+      csms:
+        condition: service_healthy
+    environment:
+      OCPP_VERSION: "1.6"
+      CSMS_URL: ${CSMS_URL:-ws://csms:9000/CP_001}
+      CHARGE_POINT_ID: ${CHARGE_POINT_ID:-CP_001}
+      SCENARIO_ID: ${SCENARIO_ID:-baseline}
+      SCENARIO_TYPE: ${SCENARIO_TYPE:-baseline}
+      HEARTBEAT_INTERVAL_SEC: ${HEARTBEAT_INTERVAL_SEC:-30}
+      SCENARIO_MODE: ${SCENARIO_MODE:-idle}
+      SCENARIO_DURATION_SEC: ${SCENARIO_DURATION_SEC:-600}
+      SETUP_BOOT_NOTIFICATION: ${SETUP_BOOT_NOTIFICATION:-1}
+      EXCLUDE_BOOT_FROM_SCENARIO: ${EXCLUDE_BOOT_FROM_SCENARIO:-1}
+      AUTO_START_SCENARIO: ${AUTO_START_SCENARIO:-0}
+      ENABLE_SECC: ${ENABLE_SECC:-1}
+      ENABLE_STATUS_NOTIFICATION: ${ENABLE_STATUS_NOTIFICATION:-0}
+      ENABLE_AUTHORIZE: ${ENABLE_AUTHORIZE:-1}
+      METER_INTERVAL_SEC: ${METER_INTERVAL_SEC:-60}
+      ISO15118_INTERFACE: ${ISO15118_INTERFACE:-eth1}
+      NETWORK_INTERFACE: ${NETWORK_INTERFACE:-eth1}
+      LOG_LEVEL: ${ISO15118_LOG_LEVEL:-DEBUG}
+      MESSAGE_LOG_JSON: ${ISO15118_MESSAGE_LOG_JSON:-True}
+      MESSAGE_LOG_EXI: ${ISO15118_MESSAGE_LOG_EXI:-False}
+      SECC_CMD: ${SECC_CMD:-}
+      SHARED_DIR: /shared
+      LOG_DIR: /logs
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    volumes:
+      - ./logs/evse:/logs
+      - ./shared:/shared
+    networks:
+      ocpp_net:
+        ipv4_address: ${OCPP_EVSE_IP:-172.28.240.10}
+      iso15118_net:
+        ipv4_address: ${ISO_EVSE_IP:-172.28.241.10}
+        ipv6_address: ${ISO_EVSE_IPV6:-fd00:1511:8::10}
+
+  evcc:
+    build:
+      context: .
+      dockerfile: docker/evcc/Dockerfile
+    init: true
+    environment:
+      RUN_EVCC: ${RUN_EVCC:-0}
+      SCENARIO_ID: ${SCENARIO_ID:-baseline}
+      SCENARIO_TYPE: ${SCENARIO_TYPE:-baseline}
+      SCENARIO_DURATION_SEC: ${SCENARIO_DURATION_SEC:-600}
+      ISO15118_STOP_LEAD_SEC: ${ISO15118_STOP_LEAD_SEC:-10}
+      ISO15118_INTERFACE: ${EVCC_ISO15118_INTERFACE:-eth0}
+      NETWORK_INTERFACE: ${EVCC_NETWORK_INTERFACE:-eth0}
+      LOG_LEVEL: ${ISO15118_LOG_LEVEL:-DEBUG}
+      MESSAGE_LOG_JSON: ${ISO15118_MESSAGE_LOG_JSON:-True}
+      MESSAGE_LOG_EXI: ${ISO15118_MESSAGE_LOG_EXI:-False}
+      EVCC_CMD: ${EVCC_CMD:-}
+      SHARED_DIR: /shared
+      LOG_DIR: /logs
+      AUTO_START_SCENARIO: ${AUTO_START_SCENARIO:-0}
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    volumes:
+      - ./logs/evcc:/logs
+      - ./shared:/shared
+    networks:
+      iso15118_net:
+        ipv4_address: ${ISO_EVCC_IP:-172.28.241.20}
+        ipv6_address: ${ISO_EVCC_IPV6:-fd00:1511:8::20}
+
+  attacker:
+    build:
+      context: .
+      dockerfile: docker/attacker/Dockerfile
+    init: true
+    command: ["sleep", "infinity"]
+    volumes:
+      - ./logs/attacker:/logs/attacker
+      - ./shared:/shared
+    networks:
+      ocpp_net:
+        ipv4_address: ${OCPP_ATTACKER_IP:-172.28.240.40}
+
+  capture-evse:
+    build:
+      context: .
+      dockerfile: docker/attacker/Dockerfile
+    init: true
+    depends_on:
+      evse:
+        condition: service_started
+    network_mode: "service:evse"
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    environment:
+      CAPTURE_AUTO_START: ${CAPTURE_AUTO_START:-0}
+      CAPTURE_DURATION_SEC: ${CAPTURE_DURATION_SEC:-600}
+      CAPTURE_FILE: ${CAPTURE_FILE:-capture.pcap}
+    volumes:
+      - ./pcaps:/pcaps
+      - ./shared:/shared
+    command:
+      - /bin/bash
+      - -lc
+      - >
+        if [ "${CAPTURE_AUTO_START:-0}" = "1" ]; then
+          timeout "${CAPTURE_DURATION_SEC:-600}" tcpdump -U -n -i any -w "/pcaps/${CAPTURE_FILE:-capture.pcap}";
+        else
+          sleep infinity;
+        fi
+
+networks:
+  ocpp_net:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: ${OCPP_NET_SUBNET:-172.28.240.0/24}
+  iso15118_net:
+    driver: bridge
+    enable_ipv6: true
+    ipam:
+      config:
+        - subnet: ${ISO_NET_SUBNET:-172.28.241.0/24}
+        - subnet: ${ISO_NET_SUBNET_V6:-fd00:1511:8::/64}

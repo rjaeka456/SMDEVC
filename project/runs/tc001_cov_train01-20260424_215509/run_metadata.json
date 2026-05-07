@@ -1,0 +1,15 @@
+{
+  "scenario_id": "tc001_cov_train01",
+  "scenario_type": "attack_idle",
+  "run_dir": "runs/tc001_cov_train01-20260424_215509",
+  "archived_at_epoch": 1777035624.4649725,
+  "archived_at_iso": "2026-04-24T13:00:24.464Z",
+  "pcap_file": "pcaps/tc001_cov_train01_evse.pcap",
+  "pcap": {
+    "pcap_file": "pcaps/tc001_cov_train01_evse.pcap",
+    "archived_pcap_file": "runs/tc001_cov_train01-20260424_215509/pcaps/tc001_cov_train01_evse.pcap",
+    "size_bytes": 209310,
+    "sha256": "5b0d7ecbb474fb0ce794f076f69a19a93efd582c0f7dbc63cdcf82373325030a"
+  },
+  "timing_log": "logs/tc001_cov_train01_timing.log"
+}

@@ -1,0 +1,37 @@
+{
+  "mode": "power_consumption_cicevse2024",
+  "origin": "/home/hoon/smdevc/dataset_origin",
+  "source_file": "/home/hoon/smdevc/dataset_origin/Power Consumption/EVSE-B-PowerCombined.csv",
+  "rows_raw": 115298,
+  "rows_usable": 115298,
+  "rows_dropped": 0,
+  "power_feature_count": 25,
+  "group_size": 600,
+  "sequence_length": 10,
+  "label_counts": {
+    "1": 100935,
+    "0": 14363
+  },
+  "scenario_family_counts": {
+    "dos": 34884,
+    "recon": 33318,
+    "backdoor": 21137,
+    "benign": 14363,
+    "host_attack": 11596
+  },
+  "split_counts": {
+    "train": {
+      "rows": 74745,
+      "groups": 128
+    },
+    "val": {
+      "rows": 17616,
+      "groups": 30
+    },
+    "test": {
+      "rows": 22937,
+      "groups": 39
+    }
+  },
+  "smdevc_rule_basis": "Power/current/voltage robust-normal profile proxies for BR-7; other rules remain NotApplicable when fields are absent."
+}

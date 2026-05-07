@@ -1,0 +1,37 @@
+{
+  "mode": "host_kernel_cicevse2024",
+  "origin": "/home/hoon/smdevc/dataset_origin",
+  "source_file": "/home/hoon/smdevc/dataset_origin/Host Events/EVSE-B-HPC-Kernel-Events-Combined.csv",
+  "rows_raw": 8474,
+  "rows_usable": 8468,
+  "rows_dropped": 6,
+  "kernel_feature_count": 813,
+  "group_size": 50,
+  "sequence_length": 10,
+  "label_counts": {
+    "1": 6166,
+    "0": 2302
+  },
+  "scenario_family_counts": {
+    "benign": 2302,
+    "backdoor": 2302,
+    "cryptojacking": 1793,
+    "recon": 1206,
+    "dos": 865
+  },
+  "split_counts": {
+    "train": {
+      "rows": 5487,
+      "groups": 126
+    },
+    "val": {
+      "rows": 1311,
+      "groups": 32
+    },
+    "test": {
+      "rows": 1670,
+      "groups": 41
+    }
+  },
+  "smdevc_rule_basis": "Kernel event robust-normal profile proxies for BR-4, BR-5, and BR-7; other rules remain NotApplicable when fields are absent."
+}

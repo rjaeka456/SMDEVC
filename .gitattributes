@@ -1,0 +1,18 @@
+# Store dataset artifacts with Git LFS.
+*.csv filter=lfs diff=lfs merge=lfs -text
+*.jsonl filter=lfs diff=lfs merge=lfs -text
+*.npy filter=lfs diff=lfs merge=lfs -text
+*.npz filter=lfs diff=lfs merge=lfs -text
+*.pcap filter=lfs diff=lfs merge=lfs -text
+
+# Keep source and configuration reviewable in normal Git diffs.
+*.py text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.c text eol=lf
+*.h text eol=lf
+Dockerfile text eol=lf
+Makefile text eol=lf

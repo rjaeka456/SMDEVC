@@ -1,0 +1,2 @@
+PASS tc001_seed5: {"pcap_file": "pcaps/tc001_seed5_evse.pcap", "measurement_duration_sec": 600.0004789829254, "capture_duration_sec": 606.0734760761261, "capture_start_margin_sec": 0.02307605743408203, "capture_end_margin_sec": 6.049921035766602, "attack_windows": 5, "transition_windows": 15, "recon_count": 2, "dos_count": 3, "dry_run_count": 0}
+PASS overall: all requested scenarios validated successfully

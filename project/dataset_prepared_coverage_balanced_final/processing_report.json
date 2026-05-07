@@ -1,0 +1,410 @@
+{
+  "mode": "coverage_balanced_train_val_seed1_10_test",
+  "runs_dir": "runs",
+  "train_scenarios": [
+    "tc001_cov_train01",
+    "tc001_cov_train02",
+    "tc001_cov_train03",
+    "tc001_cov_train01_r02",
+    "tc001_cov_train02_r02",
+    "tc001_cov_train03_r02"
+  ],
+  "val_scenarios": [
+    "tc001_cov_val01",
+    "tc001_cov_val02",
+    "tc001_cov_val03",
+    "tc001_cov_val01_r02",
+    "tc001_cov_val02_r02",
+    "tc001_cov_val03_r02"
+  ],
+  "test_seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "window_size_sec": 1.0,
+  "sequence_length": 30,
+  "rows": {
+    "train": 896,
+    "val": 896,
+    "smdevc_tune": 1792,
+    "test": 6010
+  },
+  "balance": {
+    "train": {
+      "split": "train",
+      "raw_rows": 1806,
+      "usable_rows": 1305,
+      "balanced_rows": 896,
+      "attack_per_type": 32,
+      "normal_per_type": 56,
+      "class_counts": {
+        "1": 448,
+        "0": 448
+      },
+      "pattern_counts": {
+        "attack:aggressive-scan": 32,
+        "attack:icmp-flood": 32,
+        "attack:icmp-fragmentation": 32,
+        "attack:os-fingerprinting": 32,
+        "attack:pshack-flood": 32,
+        "attack:service-version-detection": 32,
+        "attack:slowloris-scan": 32,
+        "attack:syn-flood": 32,
+        "attack:syn-stealth-scan": 32,
+        "attack:synonymousIP-flood": 32,
+        "attack:tcp-flood": 32,
+        "attack:tcp-port-scan": 32,
+        "attack:udp-flood": 32,
+        "attack:vulnerability-scan": 32,
+        "normal:charging:benign-delay": 56,
+        "normal:charging:benign-jitter": 56,
+        "normal:charging:normal-charging": 56,
+        "normal:charging:normal-meter-values": 56,
+        "normal:idle:benign-delay": 56,
+        "normal:idle:benign-jitter": 56,
+        "normal:idle:heartbeat": 56,
+        "normal:idle:normal-idle": 56
+      },
+      "oversampled_patterns": {
+        "attack:tcp-port-scan": {
+          "available": 2,
+          "selected": 32
+        },
+        "attack:service-version-detection": {
+          "available": 2,
+          "selected": 32
+        },
+        "attack:os-fingerprinting": {
+          "available": 2,
+          "selected": 32
+        },
+        "attack:aggressive-scan": {
+          "available": 18,
+          "selected": 32
+        },
+        "attack:syn-stealth-scan": {
+          "available": 2,
+          "selected": 32
+        },
+        "attack:vulnerability-scan": {
+          "available": 2,
+          "selected": 32
+        }
+      }
+    },
+    "val": {
+      "split": "val",
+      "raw_rows": 1806,
+      "usable_rows": 1305,
+      "balanced_rows": 896,
+      "attack_per_type": 32,
+      "normal_per_type": 56,
+      "class_counts": {
+        "1": 448,
+        "0": 448
+      },
+      "pattern_counts": {
+        "attack:aggressive-scan": 32,
+        "attack:icmp-flood": 32,
+        "attack:icmp-fragmentation": 32,
+        "attack:os-fingerprinting": 32,
+        "attack:pshack-flood": 32,
+        "attack:service-version-detection": 32,
+        "attack:slowloris-scan": 32,
+        "attack:syn-flood": 32,
+        "attack:syn-stealth-scan": 32,
+        "attack:synonymousIP-flood": 32,
+        "attack:tcp-flood": 32,
+        "attack:tcp-port-scan": 32,
+        "attack:udp-flood": 32,
+        "attack:vulnerability-scan": 32,
+        "normal:charging:benign-delay": 56,
+        "normal:charging:benign-jitter": 56,
+        "normal:charging:normal-charging": 56,
+        "normal:charging:normal-meter-values": 56,
+        "normal:idle:benign-delay": 56,
+        "normal:idle:benign-jitter": 56,
+        "normal:idle:heartbeat": 56,
+        "normal:idle:normal-idle": 56
+      },
+      "oversampled_patterns": {
+        "attack:tcp-port-scan": {
+          "available": 2,
+          "selected": 32
+        },
+        "attack:service-version-detection": {
+          "available": 2,
+          "selected": 32
+        },
+        "attack:os-fingerprinting": {
+          "available": 2,
+          "selected": 32
+        },
+        "attack:aggressive-scan": {
+          "available": 18,
+          "selected": 32
+        },
+        "attack:syn-stealth-scan": {
+          "available": 2,
+          "selected": 32
+        },
+        "attack:vulnerability-scan": {
+          "available": 2,
+          "selected": 32
+        }
+      }
+    }
+  },
+  "coverage_runs": {
+    "train": [
+      {
+        "seed": 1101,
+        "scenario_type": "attack_idle",
+        "scenario_mode": "idle",
+        "run_dir": "runs/tc001_cov_train01-20260424_215509",
+        "pcap_path": "runs/tc001_cov_train01-20260424_215509/pcaps/tc001_cov_train01_evse.pcap",
+        "scenario_id": "tc001_cov_train01",
+        "packet_rows": 2759,
+        "window_rows": 301,
+        "attack_windows": 45
+      },
+      {
+        "seed": 1102,
+        "scenario_type": "attack_charging",
+        "scenario_mode": "charging",
+        "run_dir": "runs/tc001_cov_train02-20260424_220541",
+        "pcap_path": "runs/tc001_cov_train02-20260424_220541/pcaps/tc001_cov_train02_evse.pcap",
+        "scenario_id": "tc001_cov_train02",
+        "packet_rows": 6243,
+        "window_rows": 301,
+        "attack_windows": 73
+      },
+      {
+        "seed": 1103,
+        "scenario_type": "attack_idle",
+        "scenario_mode": "idle",
+        "run_dir": "runs/tc001_cov_train03-20260424_221616",
+        "pcap_path": "runs/tc001_cov_train03-20260424_221616/pcaps/tc001_cov_train03_evse.pcap",
+        "scenario_id": "tc001_cov_train03",
+        "packet_rows": 1525,
+        "window_rows": 301,
+        "attack_windows": 85
+      },
+      {
+        "seed": 2101,
+        "scenario_type": "attack_idle",
+        "scenario_mode": "idle",
+        "run_dir": "runs/tc001_cov_train01_r02-20260424_220025",
+        "pcap_path": "runs/tc001_cov_train01_r02-20260424_220025/pcaps/tc001_cov_train01_r02_evse.pcap",
+        "scenario_id": "tc001_cov_train01_r02",
+        "packet_rows": 2753,
+        "window_rows": 301,
+        "attack_windows": 45
+      },
+      {
+        "seed": 2102,
+        "scenario_type": "attack_charging",
+        "scenario_mode": "charging",
+        "run_dir": "runs/tc001_cov_train02_r02-20260424_221058",
+        "pcap_path": "runs/tc001_cov_train02_r02-20260424_221058/pcaps/tc001_cov_train02_r02_evse.pcap",
+        "scenario_id": "tc001_cov_train02_r02",
+        "packet_rows": 6252,
+        "window_rows": 301,
+        "attack_windows": 72
+      },
+      {
+        "seed": 2103,
+        "scenario_type": "attack_idle",
+        "scenario_mode": "idle",
+        "run_dir": "runs/tc001_cov_train03_r02-20260424_222133",
+        "pcap_path": "runs/tc001_cov_train03_r02-20260424_222133/pcaps/tc001_cov_train03_r02_evse.pcap",
+        "scenario_id": "tc001_cov_train03_r02",
+        "packet_rows": 1535,
+        "window_rows": 301,
+        "attack_windows": 85
+      }
+    ],
+    "val": [
+      {
+        "seed": 2101,
+        "scenario_type": "attack_charging",
+        "scenario_mode": "charging",
+        "run_dir": "runs/tc001_cov_val01-20260424_222649",
+        "pcap_path": "runs/tc001_cov_val01-20260424_222649/pcaps/tc001_cov_val01_evse.pcap",
+        "scenario_id": "tc001_cov_val01",
+        "packet_rows": 6059,
+        "window_rows": 301,
+        "attack_windows": 65
+      },
+      {
+        "seed": 2102,
+        "scenario_type": "attack_idle",
+        "scenario_mode": "idle",
+        "run_dir": "runs/tc001_cov_val02-20260424_223724",
+        "pcap_path": "runs/tc001_cov_val02-20260424_223724/pcaps/tc001_cov_val02_evse.pcap",
+        "scenario_id": "tc001_cov_val02",
+        "packet_rows": 2938,
+        "window_rows": 301,
+        "attack_windows": 53
+      },
+      {
+        "seed": 2103,
+        "scenario_type": "attack_charging",
+        "scenario_mode": "charging",
+        "run_dir": "runs/tc001_cov_val03-20260424_224757",
+        "pcap_path": "runs/tc001_cov_val03-20260424_224757/pcaps/tc001_cov_val03_evse.pcap",
+        "scenario_id": "tc001_cov_val03",
+        "packet_rows": 6468,
+        "window_rows": 301,
+        "attack_windows": 84
+      },
+      {
+        "seed": 3101,
+        "scenario_type": "attack_charging",
+        "scenario_mode": "charging",
+        "run_dir": "runs/tc001_cov_val01_r02-20260424_223206",
+        "pcap_path": "runs/tc001_cov_val01_r02-20260424_223206/pcaps/tc001_cov_val01_r02_evse.pcap",
+        "scenario_id": "tc001_cov_val01_r02",
+        "packet_rows": 6045,
+        "window_rows": 301,
+        "attack_windows": 65
+      },
+      {
+        "seed": 3102,
+        "scenario_type": "attack_idle",
+        "scenario_mode": "idle",
+        "run_dir": "runs/tc001_cov_val02_r02-20260424_224241",
+        "pcap_path": "runs/tc001_cov_val02_r02-20260424_224241/pcaps/tc001_cov_val02_r02_evse.pcap",
+        "scenario_id": "tc001_cov_val02_r02",
+        "packet_rows": 2956,
+        "window_rows": 301,
+        "attack_windows": 53
+      },
+      {
+        "seed": 3103,
+        "scenario_type": "attack_charging",
+        "scenario_mode": "charging",
+        "run_dir": "runs/tc001_cov_val03_r02-20260424_225314",
+        "pcap_path": "runs/tc001_cov_val03_r02-20260424_225314/pcaps/tc001_cov_val03_r02_evse.pcap",
+        "scenario_id": "tc001_cov_val03_r02",
+        "packet_rows": 6434,
+        "window_rows": 301,
+        "attack_windows": 85
+      }
+    ],
+    "test": [
+      {
+        "seed": 1,
+        "scenario_type": "attack_idle",
+        "scenario_mode": "idle",
+        "run_dir": "runs/tc001_seed1-20260424_231538",
+        "pcap_path": "runs/tc001_seed1-20260424_231538/pcaps/tc001_seed1_evse.pcap",
+        "packet_rows": 1384,
+        "window_rows": 601,
+        "attack_windows": 79
+      },
+      {
+        "seed": 2,
+        "scenario_type": "attack_idle",
+        "scenario_mode": "idle",
+        "run_dir": "runs/tc001_seed2-20260424_232556",
+        "pcap_path": "runs/tc001_seed2-20260424_232556/pcaps/tc001_seed2_evse.pcap",
+        "packet_rows": 612,
+        "window_rows": 601,
+        "attack_windows": 32
+      },
+      {
+        "seed": 3,
+        "scenario_type": "attack_idle",
+        "scenario_mode": "idle",
+        "run_dir": "runs/tc001_seed3-20260424_233612",
+        "pcap_path": "runs/tc001_seed3-20260424_233612/pcaps/tc001_seed3_evse.pcap",
+        "packet_rows": 614,
+        "window_rows": 601,
+        "attack_windows": 32
+      },
+      {
+        "seed": 4,
+        "scenario_type": "attack_charging",
+        "scenario_mode": "charging",
+        "run_dir": "runs/tc001_seed4-20260424_234628",
+        "pcap_path": "runs/tc001_seed4-20260424_234628/pcaps/tc001_seed4_evse.pcap",
+        "packet_rows": 10946,
+        "window_rows": 601,
+        "attack_windows": 44
+      },
+      {
+        "seed": 5,
+        "scenario_type": "attack_charging",
+        "scenario_mode": "charging",
+        "run_dir": "runs/tc001_seed5-20260424_235644",
+        "pcap_path": "runs/tc001_seed5-20260424_235644/pcaps/tc001_seed5_evse.pcap",
+        "packet_rows": 10876,
+        "window_rows": 601,
+        "attack_windows": 40
+      },
+      {
+        "seed": 6,
+        "scenario_type": "attack_charging",
+        "scenario_mode": "charging",
+        "run_dir": "runs/tc001_seed6-20260425_000702",
+        "pcap_path": "runs/tc001_seed6-20260425_000702/pcaps/tc001_seed6_evse.pcap",
+        "packet_rows": 13203,
+        "window_rows": 601,
+        "attack_windows": 68
+      },
+      {
+        "seed": 7,
+        "scenario_type": "attack_charging",
+        "scenario_mode": "charging",
+        "run_dir": "runs/tc001_seed7-20260425_001720",
+        "pcap_path": "runs/tc001_seed7-20260425_001720/pcaps/tc001_seed7_evse.pcap",
+        "packet_rows": 10734,
+        "window_rows": 601,
+        "attack_windows": 33
+      },
+      {
+        "seed": 8,
+        "scenario_type": "attack_idle",
+        "scenario_mode": "idle",
+        "run_dir": "runs/tc001_seed8-20260425_002737",
+        "pcap_path": "runs/tc001_seed8-20260425_002737/pcaps/tc001_seed8_evse.pcap",
+        "packet_rows": 864,
+        "window_rows": 601,
+        "attack_windows": 37
+      },
+      {
+        "seed": 9,
+        "scenario_type": "attack_idle",
+        "scenario_mode": "idle",
+        "run_dir": "runs/tc001_seed9-20260425_003754",
+        "pcap_path": "runs/tc001_seed9-20260425_003754/pcaps/tc001_seed9_evse.pcap",
+        "packet_rows": 4699,
+        "window_rows": 601,
+        "attack_windows": 38
+      },
+      {
+        "seed": 10,
+        "scenario_type": "attack_charging",
+        "scenario_mode": "charging",
+        "run_dir": "runs/tc001_seed10-20260425_004811",
+        "pcap_path": "runs/tc001_seed10-20260425_004811/pcaps/tc001_seed10_evse.pcap",
+        "packet_rows": 11172,
+        "window_rows": 601,
+        "attack_windows": 48
+      }
+    ]
+  },
+  "test_label_counts": {
+    "0": 5559,
+    "1": 451
+  }
+}

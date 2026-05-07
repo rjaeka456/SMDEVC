@@ -1,0 +1,15 @@
+{
+  "scenario_id": "tc001_seed5",
+  "scenario_type": "attack_charging",
+  "run_dir": "runs/tc001_seed5-20260424_235644",
+  "archived_at_epoch": 1777043221.5970383,
+  "archived_at_iso": "2026-04-24T15:07:01.597Z",
+  "pcap_file": "pcaps/tc001_seed5_evse.pcap",
+  "pcap": {
+    "pcap_file": "pcaps/tc001_seed5_evse.pcap",
+    "archived_pcap_file": "runs/tc001_seed5-20260424_235644/pcaps/tc001_seed5_evse.pcap",
+    "size_bytes": 1937576,
+    "sha256": "89ab01e7b6d51eb8d48f1d922a41b00ea1364579865e755a4b68ebb672605b0f"
+  },
+  "timing_log": "logs/tc001_seed5_timing.log"
+}

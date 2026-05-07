@@ -1,0 +1,15 @@
+{
+  "scenario_id": "tc001_seed9",
+  "scenario_type": "attack_idle",
+  "run_dir": "runs/tc001_seed9-20260425_003754",
+  "archived_at_epoch": 1777045690.36682,
+  "archived_at_iso": "2026-04-24T15:48:10.366Z",
+  "pcap_file": "pcaps/tc001_seed9_evse.pcap",
+  "pcap": {
+    "pcap_file": "pcaps/tc001_seed9_evse.pcap",
+    "archived_pcap_file": "runs/tc001_seed9-20260425_003754/pcaps/tc001_seed9_evse.pcap",
+    "size_bytes": 362968,
+    "sha256": "2b023fd73b2d6db5473e3b53a47a87f9fcbe03ece7a389811bd53869bdadd940"
+  },
+  "timing_log": "logs/tc001_seed9_timing.log"
+}
